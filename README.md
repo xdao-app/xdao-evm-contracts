@@ -8,7 +8,7 @@
 
 Smart contracts behind [XDAO](https://www.xdao.app), the platform for digital autonomous organizations. A DAO created on XDAO holds its own treasury, issues LP tokens to its members and executes every action through on-chain voting. The same contracts run on 45+ EVM chains, including Ethereum, BNB Chain, Arbitrum, Base, Polygon, Optimism and Avalanche.
 
-[Website](https://www.xdao.app)&nbsp;&nbsp;|&nbsp;&nbsp;[Launch app](https://www.xdao.app/42161)&nbsp;&nbsp;|&nbsp;&nbsp;[Docs](https://docs.xdao.app/evm)&nbsp;&nbsp;|&nbsp;&nbsp;[Dune](https://dune.com/xdaoapp/xdao-ecosystem)
+[Website](https://www.xdao.app)&nbsp;&nbsp;|&nbsp;&nbsp;[Launch app](https://www.xdao.app/42161)&nbsp;&nbsp;|&nbsp;&nbsp;[Docs](https://docs.xdao.app)&nbsp;&nbsp;|&nbsp;&nbsp;[Dune](https://dune.com/xdaoapp/xdao-ecosystem)
 
 ## Repository layout
 
