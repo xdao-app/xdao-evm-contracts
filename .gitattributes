@@ -1,0 +1,5 @@
+# Count only contract code in GitHub language stats
+test/** linguist-detectable=false
+scripts/** linguist-detectable=false
+hardhat.config.ts linguist-detectable=false
+.eslintrc.js linguist-detectable=false
